@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/tjackenpacken/taskbar-groups/master/main/Icon.ico" alt="Taskbar Groups" width="96" />
 </p>
 
+as a note i abandoned this idea. This was just a test.
+
 # Taskbar Groups — drag to group
 
 Available Windows pinned shortcuts and visible running apps appear automatically in a compact strip on startup. Drag an app onto another app to make a group immediately. Names, icons and launcher links are generated automatically; every change saves without a group editor.
